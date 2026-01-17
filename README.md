@@ -24,3 +24,4 @@
   - Mouse Pointer: Aim
 * The Objective in this game is to dodge as many Snowballs as possible, aim and shoot Snowballs at GingerBread Men, collect Coins and Keys and Purchase, and try to go through as many rounds as possible.
 * This is my first repository made by me, that features Rust being used.
+* Note: In order to download the executable, go to the Releases tab.
